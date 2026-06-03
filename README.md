@@ -106,7 +106,7 @@ The application uses a C# `enum` to drive the following menu:
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/retroslice-token-system.git
+git clone https://github.com/Nicholas005/PRG-181/tree/main
 
 # Navigate to the project folder
 cd retroslice-token-system
